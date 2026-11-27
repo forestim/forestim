@@ -1,4 +1,4 @@
-# Hola, soy Kevin Navarrete 👋
+# Kevin Navarrete Zurita
 
 **Ingeniero de Machine Learning** en Foco en Obra · Ingeniero Civil en Telecomunicaciones (Universidad de Concepción)
 📍 Concepción, Chile · 🎓 Magíster en Inteligencia Artificial UdeC (ingreso 2027)
